@@ -1,5 +1,23 @@
 # SIDECHANNEL
 
+[English](#english-overview) · [简体中文](#简体中文) · [日本語](#日本語) · [Français](#français)
+
+### English overview
+
+SIDECHANNEL visualizes local sensor readings such as heat, vibration, and light on a shared map. The repository includes a simulator and tools for recording and replaying sessions; correlation does not establish causation.
+
+### 简体中文
+
+SIDECHANNEL 将热、振动和光照等本地传感器读数呈现在同一张空间图中。仓库包含模拟器以及会话记录与回放工具；读数之间的相关性并不能证明因果关系。
+
+### 日本語
+
+SIDECHANNEL は、熱や振動、光などのローカルセンサーの測定値を一つの空間マップに表示します。シミュレーターとセッションの記録・再生機能を備えています。相関だけでは因果関係を示せません。
+
+### Français
+
+SIDECHANNEL visualise sur une même carte des mesures issues de capteurs locaux, comme la chaleur, les vibrations ou la lumière. Le dépôt comprend un simulateur et des outils d’enregistrement et de relecture. Une corrélation ne prouve pas un lien de causalité.
+
 SIDECHANNEL is a local-first spatial sensing explorer for making incidental emissions visible in one shared scene. It is designed to bring RF, magnetic field, heat, vibration, sound features, network rates, electrical load, Bluetooth aggregates, and light flicker into a common coordinate system.
 
 ## Current repository contents
